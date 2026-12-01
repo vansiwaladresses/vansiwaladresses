@@ -104,6 +104,12 @@ def main():
     print(f"products.json  -> {len(catalog['products'])} products")
     print(f"data.js        -> {os.path.relpath(DATA_JS_PATH, ROOT)}")
 
+    try:
+        from generate_ai_assets import main as generate_ai_main
+        generate_ai_main()
+    except Exception as exc:  # noqa: BLE001
+        print(f"AI asset generation skipped: {exc}")
+
 
 if __name__ == "__main__":
     main()

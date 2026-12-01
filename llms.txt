@@ -1,0 +1,40 @@
+# Vansiwala Dresses — Bal Gopal Handmade Poshak & Puja Bhandar
+
+> Official website and catalog for Vansiwala Dresses (Plot 70, Janta Vihar, Near RO Plant, Najafgarh, New Delhi 110043, India). Handcrafted Bal Gopal & Laddu Gopal poshak (sizes 0–12 no), Khatu Shyam Ji & Mata Rani outfits, singhasan, jhula, bansuri, mala, and puja shringar with a 1-year stitch warranty and Pan-India delivery.
+
+## Key Links & Machine-Readable Endpoints
+- [Storefront Home](https://vansiwaladresses.github.io/vansiwaladresses/): Interactive catalog, size filters, Shringar Bag, and WhatsApp/UPI checkout
+- [Complete Product Catalog (Markdown)](https://vansiwaladresses.github.io/vansiwaladresses/llms-full.txt): All 234 products with live INR prices, categories, image URLs, and WhatsApp order links
+- [Product Catalog (JSON)](https://vansiwaladresses.github.io/vansiwaladresses/products.json): Structured JSON catalog of all 234 items
+- [URL Search](https://vansiwaladresses.github.io/vansiwaladresses/?q=jhula): Supports `?q=`, `?cat=`, `?size=`, `?max=`, and `?product=` query parameters
+- [Sitemap](https://vansiwaladresses.github.io/vansiwaladresses/sitemap.xml): XML sitemap for crawlers
+
+## Store Contact, Hours & Location
+- **Phone (Call):** +919625979355
+- **WhatsApp Orders:** https://wa.me/919625979355
+- **Email:** vansiwaladresses@gmail.com
+- **Address:** Plot 70, Janta Vihar, Near RO Plant, Najafgarh, New Delhi - 110043, India
+- **Google Maps:** https://www.google.com/maps/place/Vansiwala+Dresses+-+Bal+Gopal+HandMade+Poshak+and+Puja+Bhandar/data=!4m2!3m1!1s0x0:0x40115be75a2a663a
+- **Store Hours:** Monday 8:00 AM – 7:00 PM IST; Tuesday – Sunday 9:00 AM – 7:00 PM IST
+
+## Categories
+- **Bal Gopal Poshak** (`?cat=bal-gopal-poshak`): 20 items
+- **Khatu Shyam / Mata Rani** (`?cat=khatu-shyam`): 7 items
+- **Accessories** (`?cat=accessories`): 136 items
+- **Handmade Special** (`?cat=handmade-special`): 71 items
+
+## Bal Gopal / Laddu Gopal Size Guide (0–12 no)
+- `0 no`: 1.5–2.0 in idol height (4.5–5 in poshak diameter)
+- `1 no`: 2.2–2.5 in idol height (5.5–6 in diameter)
+- `2 no`: 2.8–3.2 in idol height (6.5–7 in diameter)
+- `3 no`: 3.5–4.0 in idol height (7.5–8 in diameter)
+- `4 no`: 4.2–4.8 in idol height (8.5–9 in diameter)
+- `5 no`: 5.0–5.8 in idol height (10–10.5 in diameter)
+- `6 no`: 6.0–6.8 in idol height (11.5–12 in diameter)
+- `7–8 no`: 7.5–9.0 in idol height (13.5–15 in diameter)
+- `10–12 no`: 10–12.5 in idol height (16–19 in diameter)
+
+## Shipping, Warranty & Payments
+- **Shipping:** Free Pan-India delivery on orders above ₹499; flat ₹60 delivery fee below ₹499. Delhi NCR arrives in 1–2 days; rest of India in 3–5 working days. Store pickup available in Najafgarh.
+- **1-Year Stitch Warranty:** Free repair or replacement for any loose handmade stitching or lace defects within 1 year.
+- **Accepted Payments:** UPI (GPay, PhonePe, Paytm), WhatsApp Pay, Cash on Delivery (eligible orders), Cash/UPI at Najafgarh store.
